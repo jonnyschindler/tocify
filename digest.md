@@ -1,228 +1,432 @@
-# Weekly ToC Digest (week of 2026-12-15)
+# Weekly ToC Digest (week of 2026-12-21)
 
-This week's feed contains several relevant papers on sleep neurophysiology, memory consolidation, EEG analysis, and neural oscillations. Highest priority items involve EEG microstate dynamics, sleep-dependent processes, and computational analyses of human electrophysiology. Several papers on hippocampal mechanisms and memory replay align well with user research interests. Three items reviewed. No papers strongly align with user's research interests in sleep-related memory replay, neural oscillations, aperiodic dynamics, and electrophysiology methods. All items scored low due to lack of focus on neural dynamics, electrophysiological recordings, or computational approaches to brain activity.
+Items scored across sleep, epilepsy, neural dynamics, neural methods, and consciousness topics. Strong emphasis on EEG/MEG methods, neural oscillations, spectral analysis, and electrophysiology. Down-weighted purely clinical, fMRI-only, or behavioral papers lacking neural mechanistic insights. Most RSS items are off-topic (clinical trials, molecular biology, astronomy, gene editing ethics). Only a few papers have potential relevance to neural dynamics or electrophysiology. No papers strongly match your research focus on sleep-related memory replay, oscillations, aperiodic dynamics, or clinical electrophysiology.
 
-**Included:** 23 (score ≥ 0.35)  
-**Scored:** 53 total items
+**Included:** 26 (score ≥ 0.35)  
+**Scored:** 44 total items
 
 ---
 
-## [EEG microstates change more rapidly and approximate entropy increases under the acute effect of psilocybin](https://www.biorxiv.org/content/10.64898/2026.12.11.773293v1)
+## [EEG Microstate Development in Early Childhood Tracks the Spatial Reorganization of a Maturing Brain Rhythm](https://www.biorxiv.org/content/10.64898/2026.12.18.775182v1?rss=1)
 *bioRxiv*  
 Score: **0.82**  
-Published: 2026-12-14T00:00:00+00:00
-Tags: EEG, microstates, brain states, approximate entropy, methods
+Published: 2026-12-20T00:00:00+00:00
+Tags: EEG, microstates, neural oscillations, development, spectral analysis
 
-Directly analyzes EEG spatiotemporal dynamics and state changes using microstate and approximate entropy methods, relevant to consciousness and neural dynamics analysis in human electrophysiology.
+Directly addresses EEG microstates and their relationship to developing brain rhythms; combines scalp EEG topography with spectral dynamics relevant to oscillatory reorganization.
 
 <details>
 <summary>RSS summary</summary>
 
-Although the therapeutic potential of psilocybin has been documented, its effects on brain spatiotemporal dynamics remain incompletely understood. Using EEG microstate and approximate entropy analyses, we compared repeated measurements from the same participants in two sessions: an open-label baseline session approximately one week before dosing, and a session after the administration of 19mg of psilocybin. In addition, a subset of the test subjects completed an 8-week Mindfulness-Based Cognitiv…
+EEG microstates, brief periods of quasi-stable scalp topography, are increasingly used to study brain development, but whether their development reflects maturing brain states or the maturing EEG spectrum is unknown. We examined microstates in 1,875 children from the YOUth Cohort Study, recorded during social and nonsocial passive viewing at three visits (mean ages 5.4 months, 10.3 months and 3.6 years). Five maps appeared at every age in full-sample templates, and four replicated across indepen…
 
 </details>
 
 ---
 
-## [Dissociable spectral components of episodic memory](https://www.cell.com/trends/cognitive-sciences/fulltext/S1364-6613(26)00261-5)
-*Trends Cogn Sci*  
-Score: **0.78**  
-Published: 2026-12-11T00:00:00+00:00
-Tags: EEG, memory, spectral analysis, theta, alpha, gamma, encoding
-
-Reviews frequency-specific EEG power modulations during episodic memory encoding and retrieval, proposing theta/alpha/gamma spectral signatures directly relevant to memory consolidation mechanisms.
-
-<details>
-<summary>RSS summary</summary>
-
-Spectral analyses of electroencephalogram recordings have revealed frequency-specific power modulations that predict successful episodic memory performance. We suggest that this literature indicates a spectral T+A−G+ signature of mnemonic success, characterized by increased low-theta (3–5 Hz), decreased alpha (8–12 Hz), and increased gamma (above 30 Hz) activity, which signal successful encoding and retrieval across a broad range of memory tasks. We propose a component theory of T+A−G+ in which …
-
-</details>
-
----
-
-## [An ultradian two-process model with a post-wake refractory period predicts REM sleep onset](https://www.biorxiv.org/content/10.64898/2026.12.12.773513v1)
-*bioRxiv*  
-Score: **0.76**  
-Published: 2026-12-14T00:00:00+00:00
-Tags: sleep, EEG, REM, NREM, oscillations, computational model
-
-Proposes mechanistic model of NREM-REM cycling using infraslow (~0.02 Hz) EEG sigma-band rhythms, directly relevant to sleep neurophysiology and oscillatory mechanisms.
-
-<details>
-<summary>RSS summary</summary>
-
-In mammals, sleep alternates between non-rapid eye movement (NREM) and REM sleep in ultradian cycles, yet the mechanisms governing the NREM-to-REM transition remain unclear. Two mechanisms have been proposed: a homeostatic ''hourglass'', in which pressure for REM builds during NREM, and an infraslow (~0.02 Hz) rhythm in sigma-band EEG power that gates this transition. Here we propose an ultradian two-process model that unifies these mechanisms: the moment-to-moment probability of entering REM is…
-
-</details>
-
----
-
-## [Targeting metabolic dysfunction restores lactate dynamics, reduces microglia, and reverses amyloid-associated NREM sleep loss](https://www.biorxiv.org/content/10.64898/2026.12.11.773411v1)
-*bioRxiv*  
-Score: **0.71**  
-Published: 2026-12-14T00:00:00+00:00
-Tags: EEG, sleep, NREM, hippocampus, neural mechanisms
-
-Uses simultaneous EEG/EMG recordings with hippocampal biosensors to characterize NREM sleep disruption, combining electrophysiological measures with neural mechanism investigation.
-
-<details>
-<summary>RSS summary</summary>
-
-Sleep loss and metabolic dysfunction emerge early in the progression of Alzheimer's disease (AD), yet the mechanisms linking these processes remain poorly understood. Here, we show that disrupted brain lactate dynamics are associated with microglial metabolic reprogramming and amyloid-associated NREM sleep loss and demonstrate that these abnormalities are reversible through metabolic intervention. Using simultaneous EEG/EMG recordings and hippocampal biosensors in APPswe/PSEN1dE9 (APP/PS1) mice,…
-
-</details>
-
----
-
-## [Neural manifolds dynamically encode and transform visual category and attentional information to support human goal-directed visual search](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004097)
+## [Auditory cortex activity and connectivity are spatially and spectrally organized in selective auditory attention](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004156)
 *PLOS Biol*  
+Score: **0.76**  
+Published: 2026-12-18T14:00:00+00:00
+Tags: ECoG, spectral analysis, neural oscillations, attention, cortical dynamics
+
+Combines ECoG/intracranial recordings with spectral analysis examining how attention modulates both slow rhythms and high-frequency activity in cortex; directly relevant to oscillatory coupling mechanisms.
+
+<details>
+<summary>RSS summary</summary>
+
+<p>by Yuesheng Ma, Gavin Mischler, Catherine Schevon, Guy M. McKhann, Stephan Bickel, Ashesh D. Mehta, Nima Mesgarani</p> Following one speaker in a crowded room depends on selective auditory attention, an ability that is often impaired in hearing loss. Attention is known to modulate both slow cortical rhythms and high-frequency activity in the auditory cortex, but these signals have mostly been studied separately and in restricted regions. It therefore remains unclear whether attentional modula…
+
+</details>
+
+---
+
+## [MEG interference rejection with surface harmonics](https://www.biorxiv.org/content/10.64898/2026.12.18.775153v1?rss=1)
+*bioRxiv*  
+Score: **0.74**  
+Published: 2026-12-19T00:00:00+00:00
+Tags: MEG, methods, signal processing, interference rejection, optically pumped magnetometers
+
+Methods paper advancing MEG preprocessing and artifact rejection for optically pumped magnetometer arrays; directly applicable to improving neural signal quality in magnetoencephalography.
+
+<details>
+<summary>RSS summary</summary>
+
+Magnetoencephalography (MEG) data are typically preprocessed using model-based interference-rejection techniques such as the signal-space separation (SSS) method. Traditionally, SSS has utilized vector spherical harmonics to construct the internal basis functions that represent the magnetic fields due to neural activity. However, this approach does not necessarily work for MEG sensor arrays based on optically pumped magnetometers (OPMs) that measure the field within close proximity to the head. …
+
+</details>
+
+---
+
+## [[2026 Round-up] Epilepsy research in 2026: advances in aetiology, precision medicine, and artificial intelligence](https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00435-7/fulltext?rss=yes)
+*Lancet Digital Health*  
+Score: **0.70**  
+Published: 2027-01-01T00:00:00+00:00
+Tags: epilepsy, focal epilepsy, precision medicine, review
+
+Comprehensive review of 2026 epilepsy research emphasizing precision approaches and AI tools; relevant for understanding current landscape of focal epilepsy mechanisms and therapeutic developments.
+
+<details>
+<summary>RSS summary</summary>
+
+The year 2026 has marked a paradigm shift in epilepsy therapy from one-size-fits-all antiseizure medications to precision therapies targeting specific disease mechanisms. Several developments have signalled an era of preventive, predictive, personalised, and participatory medicine (referred to as 4P medicine): the recognition of aetiology, mainly genetic, as a powerful driver of epilepsy science; the acceleration of genetic and small-molecule therapies and artificial intelligence (AI) tools; and…
+
+</details>
+
+---
+
+## [Free choice modulates the neural dynamics of reward-based learning in humans](https://www.biorxiv.org/content/10.64898/2026.12.17.775046v1?rss=1)
+*bioRxiv*  
 Score: **0.68**  
-Published: 2026-12-10T14:00:00+00:00
-Tags: iEEG, single-unit, population coding, neural dynamics, cognition
+Published: 2026-12-18T00:00:00+00:00
+Tags: MEG, neural dynamics, reward processing, computational neuroscience, human electrophysiology
 
-Uses single-neuron recordings from neurosurgical patients to characterize population-level neural dynamics supporting cognition, relevant to human iEEG/electrophysiology and computational approaches.
+Uses MEG to identify distinct whole-brain neural states during reward processing; relevant to understanding temporal dynamics of neural computation and state-dependent cognition.
 
 <details>
 <summary>RSS summary</summary>
 
-<p>by Jie Zhang, Shuo Wang</p> Goal-directed visual behaviors arise from the coordinated interplay of attention, memory, and visual representations within high-dimensional neural populations. However, how these interacting cognitive variables are jointly encoded and dynamically transformed at the population level to support efficient, goal-directed behavior remains largely unclear. Here, using single-neuron recordings from neurosurgical patients, we simultaneously sampled activity from the media…
+A sense of control over one's actions contributes to well-being, yet the neural dynamics underlying the interaction between choice and reward processing remain unclear. Previous computational and behavioural studies have suggested that free choice enhances positive reward prediction errors (RPEs), generating a "free-choice premium" for freely selected options. Here, using magnetoencephalography in humans, we identified distinct whole-brain states characterized by increased frontal activity and s…
 
 </details>
 
 ---
 
-## [Social location updating and step-and-tune familiarity coding in dorsal hippocampal CA2](https://www.biorxiv.org/content/10.64898/2026.12.11.773225v1)
+## [Distinct temporal trajectories of default mode network dynamics over the course of cognitive task performance.](https://www.biorxiv.org/content/10.64898/2026.12.18.775127v1?rss=1)
 *bioRxiv*  
-Score: **0.67**  
-Published: 2026-12-14T00:00:00+00:00
-Tags: hippocampus, electrophysiology, spatial coding, memory, CA2
-
-Investigates hippocampal CA2 coding mechanisms during spatial and social tasks using electrophysiology, relevant to memory and hippocampal computation.
-
-<details>
-<summary>RSS summary</summary>
-
-Social behavior requires updating conspecific locations and tracking familiarity across encounters, but how hippocampal CA2 supports these functions remains unclear. We recorded dorsal CA1 and CA2 neurons in freely moving female rats during social-relocation and dynamic multi-target tasks. Social relocation induced spatially focused firing-rate adjustments without detectable task-specific global reorganization. CA2 preferentially amplified activity near the relocated conspecific, whereas CA1 sho…
-
-</details>
-
----
-
-## [Neural correlates of combinatorial reasoning in the dorsolateral prefrontal cortex](https://www.science.org/doi/abs/10.1126/science.aeh5125)
-*Science*  
 Score: **0.65**  
-Published: 2026-12-10T07:00:11+00:00
-Tags: cortex, neural computation, cognition, prefrontal cortex
+Published: 2026-12-19T00:00:00+00:00
+Tags: MEG, neural dynamics, time-resolved analysis, default mode network, cognition
 
-Likely characterizes neural population activity during cognitive reasoning in prefrontal cortex, relevant to understanding cortical computation in human data.
+Applies time-resolved MEG analysis (TDE-DyNeMo) to characterize transient network dynamics during cognition; relevant to temporal neural dynamics and time-resolved methods for brain state characterization.
 
 <details>
 <summary>RSS summary</summary>
 
-Science, Volume 394, Issue 6829, Page 1226-1231, December 2026. <br />
+Cognitive performance evolves over the course of task execution. Recent time-resolved modelling approaches can identify transient large-scale brain networks involved in cognition, yet the resulting network dynamics are typically summarised across time or trials, obscuring their temporal evolution during task performance. We applied time-delay embedded Dynamic Network Modes (TDE-DyNeMo) to magnetoencephalographic data from 37 participants performing an information processing speed task, and chara…
 
 </details>
 
 ---
 
-## [Coordination of spike timing among the neurons of the cerebellum](https://www.nature.com/articles/s41593-026-02521-8)
+## [Generative causal testing bridges data-driven models and scientific theories in language neuroscience](https://www.nature.com/articles/s41593-026-02526-3)
 *Nature Neuroscience*  
-Score: **0.64**  
-Published: 2026-12-14T00:00:00+00:00
-Tags: oscillations, neural synchrony, spike timing, coordination
+Score: **0.65**  
+Published: 2026-12-16T00:00:00+00:00
+Tags: computational neuroscience, neural data science, cortex, methods
 
-Studies electrical coupling coordinating spike timing across neuronal populations to control synchrony, relevant to neural synchronization and oscillatory mechanisms.
+Combines computational neuroscience methods with neural data to test mechanistic theories; relevant to your computational approaches for understanding neural computation and cortical function, though not directly addressing sleep/memory/oscillations.
 
 <details>
 <summary>RSS summary</summary>
 
-<p>Nature Neuroscience, Published online: 14 December 2026; <a href="https://www.nature.com/articles/s41593-026-02521-8">doi:10.1038/s41593-026-02521-8</a></p>Electrical coupling coordinates the spike timing of inhibitory neurons, producing a pattern that promotes superposition rather than interference on the downstream neuron. This reduces spike timing variance in the target neuron.
+<p>Nature Neuroscience, Published online: 16 December 2026; <a href="https://www.nature.com/articles/s41593-026-02526-3">doi:10.1038/s41593-026-02526-3</a></p>Using methods from artificial intelligence interpretability research, the authors generate machine-written stories that drive activity in targeted brain regions, providing a way to causally test hypotheses about how the cortex represents meaning in language.
 
 </details>
 
 ---
 
-## [Dorsal and ventral mossy cells differentially regulate granule cell temporal precision and contextual integration in the hippocampal dentate gyrus](https://www.biorxiv.org/content/10.64898/2026.12.12.773612v1)
+## [Sleep in a premature aging mouse model](https://www.biorxiv.org/content/10.64898/2026.12.11.773243v1?rss=1)
 *bioRxiv*  
-Score: **0.63**  
-Published: 2026-12-15T00:00:00+00:00
-Tags: hippocampus, dentate gyrus, temporal coding, memory, circuit
-
-Examines hippocampal circuit mechanisms regulating temporal coding and pattern separation, relevant to memory encoding and hippocampal computation.
-
-<details>
-<summary>RSS summary</summary>
-
-The dentate gyrus (DG) subregion of the hippocampus plays an important role in spatial and episodic memory by performing pattern separation- a computational process that increases the specificity of memory encoding by creating distinct representations for similar inputs. In the neural circuit of the DG pattern separation is supported by strong inhibition from GABAergic interneurons (INs) in the DG and underlying hilus which contributes to sparse coding by dentate granule cells (GCs). In addition…
-
-</details>
-
----
-
-## [Human MGE organoids generate parvalbumin fast-spiking cortical interneurons and reveal SLC6A1-associated migration deficits](https://www.cell.com/neuron/fulltext/S0896-6273(26)00887-1)
-*Neuron*  
 Score: **0.62**  
-Published: 2026-12-14T00:00:00+00:00
-Tags: epilepsy, interneurons, cortex, fast-spiking, parvalbumin
+Published: 2026-12-18T00:00:00+00:00
+Tags: EEG, sleep, aging, spectral analysis, sleep stages
 
-Characterizes fast-spiking parvalbumin interneurons relevant to cortical oscillations and epilepsy mechanisms, with implications for understanding SLC6A1-associated focal epilepsy.
+Characterizes sleep EEG changes in aging model including spectral analysis of sleep stages; relevant to understanding how oscillatory signatures change with aging and disease.
 
 <details>
 <summary>RSS summary</summary>
 
-Varela, Walker, et al. describe a protocol for generating human MGE-specific organoids that give rise to parvalbumin fast-spiking interneurons, a population that is notoriously challenging to generate in vitro. When combined with human cortical organoids to generate assembloids, MGE-derived interneurons from SLC6A1-associated epilepsy display severe interneuron migration defects.
+The quality of circadian rhythms and sleep deteriorate in the course of aging, inducing alterations in the overall behavior and physiology of an organism. In the field of sleep research, aging comprises a strenuous, time-consuming and subsequently not profoundly studied area. In the present study, we investigated sleep and the sleep lectroencephalogram (EEG) in the Xpg-/- premature aging mouse model (maximum life expectancy: 18 weeks). We conducted continuous 48-h sleep recordings in mice with o…
 
 </details>
 
 ---
 
-## [Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease](https://www.science.org/doi/abs/10.1126/science.aej0828)
-*Science*  
-Score: **0.60**  
-Published: 2026-12-10T08:00:00+00:00
-Tags: epilepsy, cognitive dysfunction, neural mechanisms
-
-Addresses molecular mechanisms in focal epilepsy and associated cognitive impairment, potentially revealing neural basis for seizure-related cognition changes.
-
-<details>
-<summary>RSS summary</summary>
-
-Science, Volume 394, Issue 6829, December 2026. <br />
-
-</details>
-
----
-
-## [Eye movements explain most of the locomotor modulation of mouse visual cortex](https://www.biorxiv.org/content/10.64898/2026.12.13.773610v1)
+## [Psychedelics flatten the brain's energy landscape](https://www.biorxiv.org/content/10.64898/2026.12.11.773331v1?rss=1)
 *bioRxiv*  
-Score: **0.57**  
-Published: 2026-12-14T00:00:00+00:00
-Tags: Neuropixels, electrophysiology, neural dynamics, methods
+Score: **0.60**  
+Published: 2026-12-18T00:00:00+00:00
+Tags: consciousness, neural dynamics, brain states, computational neuroscience
 
-Uses Neuropixels recordings to characterize neural modulation during active behavior, relevant to methods for high-density electrophysiology and cross-species translational research.
+Examines how psychedelics alter global brain dynamics and state structure; relevant to consciousness mechanisms and neural state reorganization during altered brain states.
 
 <details>
 <summary>RSS summary</summary>
 
-Mice lack a fovea, yet they make frequent saccades and fixational drift whose visual function is unknown. Locomotion strongly modulates responses in mouse primary visual cortex (V1), an effect widely attributed to top-down state signals. Here we show that most of this modulation can be accounted for instead by eye movements. We recorded V1 single neuron activity with Neuropixels probes while tracking gaze position and running speed in mice in virtual reality while viewing natural scenes. Encodin…
+Beyond their well-known ability to profoundly alter consciousness, psychedelic drugs are increasingly showing promise as a single-dose treatment for depression, addiction and other resilient psychological disorders. With the increasing integration of psychedelic-assisted therapy into clinical practice, a mechanistic explanation of the therapeutic property of psychedelics is long overdue. Here, we uncover a robust flattening of the brain's rugged energy landscape under psychedelics, offering a po…
 
 </details>
 
 ---
 
-## [Learning sequences, one neuron at a time](https://www.nature.com/articles/s41583-026-01128-z)
-*Nature Rev Neurosci*  
-Score: **0.56**  
-Published: 2026-12-11T00:00:00+00:00
-Tags: hippocampus, memory, sequence encoding, learning
+## [Mechanistic Interpretability for Recurrent Computation: Time-Resolved Circuit Discovery in RNNs](https://www.biorxiv.org/content/10.64898/2026.12.11.773303v1?rss=1)
+*bioRxiv*  
+Score: **0.58**  
+Published: 2026-12-18T00:00:00+00:00
+Tags: computational neuroscience, neural timescales, time-resolved methods, circuit analysis
 
-Reviews temporal sequence encoding in hippocampal neurons during visual learning, relevant to memory consolidation and replay mechanisms.
+Develops methods for interpreting recurrent neural network dynamics at high temporal resolution; relevant to computational approaches for understanding transient neural circuit interactions.
 
 <details>
 <summary>RSS summary</summary>
 
-<p>Nature Reviews Neuroscience, Published online: 11 December 2026; <a href="https://www.nature.com/articles/s41583-026-01128-z">doi:10.1038/s41583-026-01128-z</a></p>Single neurons encode predictable temporal relationships that govern how representations of repeated visual sequences are stored in the human hippocampus.
+Despite being one of computational neuroscience's most prominent modelling tools, recurrent neural networks (RNNs) have shown limited utility for revealing explicit structure-function relationships in neuronal circuits. This shortcoming reflects the fact that recurrent computations are distributed across neurons, timesteps, and internal states, as a consequence of which, static summaries of weights or average activity often fail to reveal the transient causal interactions through which behavior …
+
+</details>
+
+---
+
+## [EEG microstate alterations during virtual reality cue-induced craving in alcohol use disorder](https://www.nature.com/articles/s41398-026-04611-4)
+*Trans Psychiatry*  
+Score: **0.55**  
+Published: 2026-12-19T00:00:00+00:00
+Tags: EEG, microstates, neural states, clinical application
+
+Uses EEG microstates to characterize state transitions during addiction-related processing; demonstrates application of scalp EEG methods to neural state dynamics.
+
+<details>
+<summary>RSS summary</summary>
+
+<p>Translational Psychiatry, Published online: 19 December 2026; <a href="https://www.nature.com/articles/s41398-026-04611-4">doi:10.1038/s41398-026-04611-4</a></p>EEG microstate alterations during virtual reality cue-induced craving in alcohol use disorder
+
+</details>
+
+---
+
+## [An organized hippocampal representation of a temporally disjointed experience](https://www.biorxiv.org/content/10.64898/2026.12.16.774643v1?rss=1)
+*bioRxiv*  
+Score: **0.54**  
+Published: 2026-12-18T00:00:00+00:00
+Tags: hippocampus, memory, neural sequences, episodic memory
+
+Addresses hippocampal sequential firing and episodic memory representation; relevant to memory consolidation and replay mechanisms during cognition.
+
+<details>
+<summary>RSS summary</summary>
+
+The hippocampus can represent experiences and store episodic memories through the sequential firing of neurons, such as place cells. Such a capability has led to the notion that the hippocampus is fundamentally a sequence-binding machine--effectively binding sequential firing in the hippocampus to sequential experiences. This could represent spaces that preserve the temporal order of experience, yet, based on behavior, animals can extract features from events and cognitively arrange them into ''…
+
+</details>
+
+---
+
+## [Behavioral and neural signatures of sense of agency with naturalistic action-outcome contingencies](https://www.biorxiv.org/content/10.64898/2026.12.18.775107v1?rss=1)
+*bioRxiv*  
+Score: **0.52**  
+Published: 2026-12-18T00:00:00+00:00
+Tags: consciousness, cognition, neural dynamics
+
+Examines neural correlates of agency and mismatch detection in ecologically-valid tasks; relevant to consciousness and cognitive mechanisms with neural dynamics.
+
+<details>
+<summary>RSS summary</summary>
+
+The sense of agency (SoA) refers to the experience of controlling our environment through our actions. When the predicted outcomes of our actions do not match the observed outcomes, a reduction in SoA is experienced. While neural markers associated with detecting such mismatch have been identified, prior studies relied on overly simple associations between actions and outcomes, such as a button press triggering a perceptual feedback. Whether similar mechanisms are at play in more ecological cond…
+
+</details>
+
+---
+
+## [[2026 Round-up] Sleep research in 2026: implications for clinical practice](https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00434-5/fulltext?rss=yes)
+*Lancet Digital Health*  
+Score: **0.50**  
+Published: 2027-01-01T00:00:00+00:00
+Tags: sleep, review, clinical application
+
+Review of sleep research advances including treatment mechanisms; provides context for clinical sleep neuroscience landscape.
+
+<details>
+<summary>RSS summary</summary>
+
+Sleep research in 2026 offered advances that could have direct effects on patient care and set the stage for future changes to clinical practice. In two phase 3 randomised controlled trials (RCTs), 273 older adolescents and adults with narcolepsy type 1 were randomised to receive either oveporexton, a first-in-class orexin receptor-2 agonist, or placebo for 12 weeks.1 Compared with placebo, oveporexton resulted in robust improvements in objective sleepiness (maintenance of wakefulness increased …
+
+</details>
+
+---
+
+## [Toward a neurocognitive framework of human intelligence](https://www.cell.com/trends/cognitive-sciences/fulltext/S1364-6613(26)00266-4?rss=yes)
+*Trends Cogn Sci*  
+Score: **0.48**  
+Published: 2026-12-18T00:00:00+00:00
+Tags: cognition, neural dynamics, network neuroscience, review
+
+Reviews neural mechanisms across levels from genetics to neurophysiology; mentions electrophysiology and network dynamics approaches relevant to cognition.
+
+<details>
+<summary>RSS summary</summary>
+
+Recent research provides groundbreaking evidence regarding the neurocognitive basis of human general intelligence. We review the latest advances in cognitive science and neuroscience, which span mechanisms of individual differences in intelligence across several complementary levels: molecular genetic studies have identified thousands of genetic variants, cellular work implicates specific neuronal phenotypes, network neuroscience emphasizes flexible brain network dynamics, and neurophysiology po…
+
+</details>
+
+---
+
+## [Stimulus novelty uncovers coding diversity in survey of visual cortex](https://www.cell.com/neuron/fulltext/S0896-6273(26)00895-0?rss=yes)
+*Neuron*  
+Score: **0.45**  
+Published: 2026-12-21T00:00:00+00:00
+Tags: electrophysiology, neural circuits, cortex, neural coding
+
+Uses multi-electrode recording from mouse cortex to identify functional cell type diversity; relevant to understanding local circuit organization and cross-species electrophysiology methods.
+
+<details>
+<summary>RSS summary</summary>
+
+Garrett et al. record from excitatory, Sst, and Vip neurons in mouse visual cortex as mice perform a change detection task with familiar or novel images. Within each genetically defined cell type, they find distinct functional subpopulations, suggesting that parallel circuits distinguish novel from familiar experiences.
+
+</details>
+
+---
+
+## [A cortical functional network mediating naturalistic navigation in humans](https://www.nature.com/articles/s41593-026-02528-1)
+*Nature Neuroscience*  
+Score: **0.45**  
+Published: 2026-12-15T00:00:00+00:00
+Tags: cortex, neural computation, cognition, methods
+
+Uses encoding models to map cortical function in naturalistic tasks; relevant to understanding large-scale cortical organization and cognition, but fMRI-only without oscillatory or temporal dynamics analysis.
+
+<details>
+<summary>RSS summary</summary>
+
+<p>Nature Neuroscience, Published online: 15 December 2026; <a href="https://www.nature.com/articles/s41593-026-02528-1">doi:10.1038/s41593-026-02528-1</a></p>Zhang et al. used fMRI and encoding models to map 11 functional regions in the human cerebral cortex that mediate naturalistic spatial navigation. Tuning in these regions is high dimensional and varies along broad gradients that span the cortex.
+
+</details>
+
+---
+
+## [Inhibitory and disinhibitory VIP interneuron-mediated circuits in neocortex](https://www.cell.com/neuron/fulltext/S0896-6273(26)00855-X?rss=yes)
+*Neuron*  
+Score: **0.44**  
+Published: 2026-12-21T00:00:00+00:00
+Tags: electrophysiology, neural circuits, cortex, inhibition
+
+Identifies distinct VIP interneuron populations through electrophysiology and their circuit roles; relevant to understanding oscillatory control and local cortical dynamics.
+
+<details>
+<summary>RSS summary</summary>
+
+The diversity of neocortical GABAergic interneurons allows for the precise regulation of cortical activity. Within vasoactive-intestinal peptide (VIP) interneurons of the somatosensory cortex, Dellal, Zurita, et al. identify four distinct populations that are differentially recruited by long-range afferents and mediate inhibitory or disinhibitory control, revealing modularity in VIP interneuron circuitry.
+
+</details>
+
+---
+
+## [The somatosensory cortex: constructing bodily representations for cognition](https://www.cell.com/trends/cognitive-sciences/fulltext/S1364-6613(26)00287-1?rss=yes)
+*Trends Cogn Sci*  
+Score: **0.42**  
+Published: 2026-12-18T00:00:00+00:00
+Tags: cortex, cognition, review
+
+Proposes framework for somatosensory cortex contributions to cognition and bodily representation; relevant to understanding cortical function in multimodal integration.
+
+<details>
+<summary>RSS summary</summary>
+
+Recent evidence shows that the somatosensory cortex contributes to a wide range of perceptual, cognitive, and social functions beyond tactile and proprioceptive processing. However, these findings have largely been interpreted within domain-specific frameworks, limiting a broader understanding of its role. Here, I propose a Constructive Workspace Framework in which the somatosensory cortex selectively constructs and configures bodily representations according to their behavioural relevance. Beha…
+
+</details>
+
+---
+
+## [Shared parieto-frontal neural circuitry but distinct neural representations for spatial attention and serial-order retrieval from verbal working memory](https://www.biorxiv.org/content/10.64898/2026.12.18.775165v1?rss=1)
+*bioRxiv*  
+Score: **0.41**  
+Published: 2026-12-19T00:00:00+00:00
+Tags: cognition, working memory
+
+Uses fMRI to identify overlapping networks for attention and memory; limited electrophysiology or computational neuroscience methods reduce relevance.
+
+<details>
+<summary>RSS summary</summary>
+
+Extensive evidence suggests that serial order information in verbal working memory (WM) is spatially represented, with earlier and later items associated with the left and right sides of space, respectively. Behavioral studies further suggest that retrieving items from WM involves shifts of spatial attention along this internal representation, similar to how spatial attention is directed to locations in the external world. While this evidence suggests that overlapping neural networks are involve…
+
+</details>
+
+---
+
+## [The locomoting state selectively amplifies activity of sensitizing neurons in primary visual cortex](https://elifesciences.org/articles/110088)
+*eLife*  
+Score: **0.40**  
+Published: 2026-12-18T00:00:00+00:00
+Tags: neural circuits, cortex, neural computation
+
+Combines calcium imaging, optogenetics, and circuit modeling in mouse V1; demonstrates state-dependent modulation of neural activity but lacks electrophysiology.
+
+<details>
+<summary>RSS summary</summary>
+
+Sensory processing in the cortex reflects both adaptation to external stimuli and changes in internal state. To investigate how these processes interact in layer 2/3 of mouse V1, we combined calcium imaging, optogenetics, and circuit modeling. We find that locomotion preferentially increases the responses of pyramidal cells (PCs) that sensitize during visual stimulation compared to those that depress. A model explains this differential modulation through: (i) variations in the strength of parval…
+
+</details>
+
+---
+
+## [Microsleep and Heart Rate–Related Changes as Predictors of Sleep Onset During the Maintenance of Wakefulness Test in Narcolepsy Type 1](https://onlinelibrary.wiley.com/doi/10.1111/jsr.70537?af=R)
+*Journal of Sleep Research*  
+Score: **0.40**  
+Published: 2026-12-15T11:04:46+00:00
+Tags: sleep, ECG, physiological signal processing
+
+Involves sleep physiology and ECG correlates; relevant to your interest in physiological signal processing and sleep mechanisms, but limited scope on diagnostic prediction without neural oscillation analysis.
+
+<details>
+<summary>RSS summary</summary>
+
+Journal of Sleep Research, EarlyView.
+
+</details>
+
+---
+
+## [Environmental enrichment during development reorganizes the directional topography of mouse proprioceptive cortex](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003929)
+*PLOS Biol*  
+Score: **0.38**  
+Published: 2026-12-17T14:00:00+00:00
+Tags: electrophysiology, cortex, development, neural circuits
+
+Uses in vivo electrophysiology to characterize developmental reorganization of proprioceptive cortex; relevant to understanding experience-dependent circuit plasticity.
+
+<details>
+<summary>RSS summary</summary>
+
+<p>by Melanie Palacio Manzano, Fei Ma, Coralie Hoffmann Schreiner, Yann Ravussin, Mario Prsa</p> The organization of proprioceptive cortex emerges from experience-dependent patterns of limb use during development, rather than merely reflecting peripheral innervation. However, the degree and specifics of these developmental changes remain poorly understood. To address this question, we investigated how early environmental enrichment (EE) reshapes the topography and functional properties of the mo…
+
+</details>
+
+---
+
+## [Multi-criteria pruning with recovery and evidence-graph reconstruction for cardiovascular disease classification in prolonged ECG recordings](https://www.nature.com/articles/s41746-026-03608-z)
+*npj Digital Med*  
+Score: **0.38**  
+Published: 2026-12-20T00:00:00+00:00
+Tags: ECG, methods, signal processing, data science
+
+Develops ML methods for ECG classification; relevant to physiological signal processing and data science approaches for time-series analysis.
+
+<details>
+<summary>RSS summary</summary>
+
+<p>npj Digital Medicine, Published online: 20 December 2026; <a href="https://www.nature.com/articles/s41746-026-03608-z">doi:10.1038/s41746-026-03608-z</a></p>Multi-criteria pruning with recovery and evidence-graph reconstruction for cardiovascular disease classification in prolonged ECG recordings
+
+</details>
+
+---
+
+## [When graphs become maps: Evidence for spatial biases in relational inference](https://www.biorxiv.org/content/10.64898/2026.12.18.775198v1?rss=1)
+*bioRxiv*  
+Score: **0.35**  
+Published: 2026-12-20T00:00:00+00:00
+Tags: cognition, memory
+
+Behavioral study of memory representation without neural data; limited relevance due to lack of electrophysiology or neural mechanisms.
+
+<details>
+<summary>RSS summary</summary>
+
+Relational memory may be organized as a graph, capturing only patterns of connectivity; or as a map, embedding items in a continuous and low-dimensional Euclidean space. Because these formats support distinct inferences and predict different forms of generalization and error, we ask whether they coexist in human memory and whether spatial structure shapes non-spatial, graph-based reasoning implicitly. Across two behavioral experiments, we show that reasoning about path lengths in a learned graph…
 
 </details>
 
@@ -230,11 +434,11 @@ Reviews temporal sequence encoding in hippocampal neurons during visual learning
 
 ## [Increased layer 5 Martinotti cell excitation reduces pyramidal cell population plasticity and improves learned motor execution](https://elifesciences.org/articles/109286)
 *eLife*  
-Score: **0.55**  
+Score: **0.35**  
 Published: 2026-12-15T00:00:00+00:00
-Tags: cortex, interneurons, motor, population dynamics
+Tags: cortex, neural dynamics, computation, methods
 
-Uses calcium imaging and chemogenetics to study interneuron control of motor cortex population dynamics, relevant to understanding inhibitory circuits and plasticity.
+Uses calcium imaging and chemogenetics to study cortical circuit function and motor learning; relevant to neural dynamics and cortical computation but lacks electrophysiology and doesn't address your primary interests in sleep/oscillations.
 
 <details>
 <summary>RSS summary</summary>
@@ -245,150 +449,4 @@ During motor activity and motor learning, pyramidal cells (PCs) in the motor cor
 
 ---
 
-## [Position x action coding in the medial entorhinal cortex of flying bats](https://www.biorxiv.org/content/10.64898/2026.12.13.773630v1)
-*bioRxiv*  
-Score: **0.54**  
-Published: 2026-12-14T00:00:00+00:00
-Tags: electrophysiology, entorhinal cortex, spatial coding, cross-species
-
-Uses electrophysiology in actively behaving animals to study entorhinal coding, relevant to cross-species understanding of memory and spatial circuits.
-
-<details>
-<summary>RSS summary</summary>
-
-Spatially tuned cells in the medial entorhinal cortex (MEC) are typically studied while animals move randomly, but real-world navigation also involves directed navigational actions such as approaching or departing from specific locations. The impact of such actions on MEC spatial coding remains unknown. In bats, each flight begins and ends with two directed actions: takeoff and landing. Here we recorded from the MEC of flying bats, and found that about a quarter of the neurons, mostly in the dee…
-
-</details>
-
----
-
-## [Temporal Organization of ERP Incongruency Effects Across Algebraic, Graphical, and Lexical Sequences](https://www.biorxiv.org/content/10.64898/2026.12.13.773737v1)
-*bioRxiv*  
-Score: **0.53**  
-Published: 2026-12-15T00:00:00+00:00
-Tags: ERP, EEG, cognition, time-resolved
-
-Analyzes event-related potentials (ERPs) across cognitive domains, relevant to understanding temporal EEG signatures of cognitive processing.
-
-<details>
-<summary>RSS summary</summary>
-
-Algebraic evaluation, language comprehension, and image interpretation all require incoming information to be assessed against context. Whether this shared demand is accompanied by a common temporal organization remains unclear. We recorded event-related potentials (ERPs) in 42 adults judging congruent and incongruent endings of algebraic, graphical, and lexical sequences. The tasks shared a four-element presentation structure, timing, and response requirements. Conventional amplitude analyses c…
-
-</details>
-
----
-
-## [Task goals configure the neural encoding of action selection in the caudal prefrontal cortex](https://www.pnas.org/doi/abs/10.1073/pnas.2622878123)
-*PNAS*  
-Score: **0.52**  
-Published: 2026-12-14T08:00:00+00:00
-Tags: prefrontal cortex, neural dynamics, cognition, decision-making
-
-Characterizes goal-dependent neural dynamics in prefrontal decision-making, relevant to understanding cortical computation during cognition.
-
----
-
-## [Structural connectivity of the human auditory thalamo-amygdala pathway is associated with the processing of environmental sounds and the affective relevance of their spectral properties](https://www.biorxiv.org/content/10.64898/2026.12.11.773222v1)
-*bioRxiv*  
-Score: **0.47**  
-Published: 2026-12-14T00:00:00+00:00
-Tags: thalamus, auditory, connectivity
-
-Examines thalamic-cortical pathway connectivity relevant to understanding subcortical-cortical interactions, though structural connectivity focus limits electrophysiology relevance.
-
-<details>
-<summary>RSS summary</summary>
-
-Rapid processing of affectively salient sounds is essential for survival and may rely on acoustic features. We recently identified a subcortical auditory pathway directly connecting the medial geniculate nucleus (MGN) of the thalamus to the basolateral amygdala (BLA) in humans, whose structural connectivity is associated with fear-related responses. However, whether this direct pathway is involved in the affective processing of naturalistic sounds and the affective impact of their acoustic prope…
-
-</details>
-
----
-
-## [Distributed and complementary dopamine signals during fear learning](https://www.biorxiv.org/content/10.64898/2026.12.13.773143v1)
-*bioRxiv*  
-Score: **0.46**  
-Published: 2026-12-15T00:00:00+00:00
-Tags: electrophysiology, learning, memory, neural synchrony
-
-Uses simultaneous recordings from multiple brain regions during learning, relevant to understanding multi-region neural coordination during memory processes.
-
-<details>
-<summary>RSS summary</summary>
-
-Dopamine is released in many regions engaged in fear learning. Although dopamine neurons are heterogeneous, how their signals are distributed and integrated during a single aversive event remains unknown. Here, we show that the same event is represented as a signed aversive prediction error in the nucleus accumbens (NAc), aversive salience in the orbitofrontal cortex (OFC), and valence-independent salience in the basolateral amygdala (BLA). We recorded dopamine simultaneously in the three target…
-
-</details>
-
----
-
-## [Associations between prenatal social disadvantage, postnatal environmental supports, and early structural brain development](https://www.cell.com/neuron/fulltext/S0896-6273(26)00857-3)
-*Neuron*  
-Score: **0.42**  
-Published: 2026-12-09T00:00:00+00:00
-Tags: development, brain structure
-
-Studies early brain development but primarily uses structural imaging; limited relevance to electrophysiology or neural dynamics.
-
-<details>
-<summary>RSS summary</summary>
-
-The cortex expands dramatically in early life. Gorham et al. demonstrates that exposure to prenatal social disadvantage is associated with smaller infant brain size, altered growth rates, and increased variability in patterns of expansion during the first 3 years of life. Importantly, postnatal environmental supports may mitigate these deleterious effects.
-
-</details>
-
----
-
-## [Cell type- and layer-specific cholinergic control of basal amygdala inputs in the dorsomedial prefrontal cortex](https://www.biorxiv.org/content/10.64898/2026.12.11.773362v1)
-*bioRxiv*  
-Score: **0.41**  
-Published: 2026-12-14T00:00:00+00:00
-Tags: prefrontal cortex, circuit mechanisms
-
-Examines circuit-level mechanisms but methodology not clearly electrophysiological; limited direct relevance to oscillations or neural dynamics analysis.
-
-<details>
-<summary>RSS summary</summary>
-
-The dorsomedial prefrontal cortex (dmPFC) and basal nucleus of the amygdala (BA) are reciprocally connected and contribute to various cognitive functions. Basal forebrain cholinergic neurons project to both regions and profoundly modulate their functions. Previous studies have established synaptic mechanisms underlying cholinergic control of dmPFC inputs within the BA, but how cholinergic receptor activation regulates BA afferents in the dmPFC remains poorly understood. Here, we examined the cho…
-
-</details>
-
----
-
-## [Journal of Sleep Research - Two‐Night Averages of Obstructive Sleep Apnea Parameters](https://onlinelibrary.wiley.com/doi/10.1111/jsr.70534)
-*Journal of Sleep Research*  
-Score: **0.38**  
-Published: 2026-12-09T09:43:17+00:00
-Tags: sleep, clinical
-
-Clinical sleep apnea study without neural dynamics or computational components; limited relevance to research interests.
-
-<details>
-<summary>RSS summary</summary>
-
-Journal of Sleep Research, EarlyView.
-
-</details>
-
----
-
-## [Lack of Consensus for Manual Mouse Sleep Scoring Limits Implementation of Automatic Deep Learning Models](https://onlinelibrary.wiley.com/doi/10.1111/jsr.70531)
-*Journal of Sleep Research*  
-Score: **0.37**  
-Published: 2026-12-11T00:55:52+00:00
-Tags: sleep, methods, machine learning
-
-Addresses sleep stage classification methodology and deep learning, relevant to neural data science methods but human EEG applicability unclear.
-
-<details>
-<summary>RSS summary</summary>
-
-Journal of Sleep Research, EarlyView.
-
-</details>
-
----
-
-_Model claude-haiku-4-5 · 13,821 in + 8,995 out tokens · est. cost this run: $0.06_
+_Model claude-haiku-4-5 · 17,385 in + 8,639 out tokens · est. cost this run: $0.06_
